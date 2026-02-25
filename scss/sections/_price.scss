@@ -1,0 +1,31 @@
+@use '../variables' as *;
+
+.price {
+    padding: 60px 0;
+    background-color: $color-light;
+
+    &__title {
+        text-align: center;
+        color: $color-primary;
+        margin-bottom: $gap;
+    }
+
+    &__list {
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: $gap / 2;
+    }
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px $gap;
+    background-color: $color-white;
+
+    &__cost {
+        color: $color-primary;
+    }
+}

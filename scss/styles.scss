@@ -1,0 +1,19 @@
+@use 'variables';
+@use 'mixins';
+
+@use 'sections/header';
+@use 'sections/mainscreen';
+@use 'sections/price';
+@use 'sections/about';
+@use 'sections/request';
+@use 'sections/footer';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial';
+}

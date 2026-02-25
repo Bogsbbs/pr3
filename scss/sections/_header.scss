@@ -1,0 +1,35 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.header {
+    background-color: $color-primary;
+    padding: 15px 0;
+
+    &__container {
+        @include container;
+    }
+
+    &__logo {
+        font-weight: bold;
+        color: $color-white;
+        font-size: 23px;
+    }
+
+    &__nav {
+        display: flex;
+        gap: $gap;
+        @media (max-width: $bp-md) {
+            flex-direction: column;
+            position: absolute;
+            background-color: $color-primary;
+        }
+    }
+    
+    &__link {
+        color: $color-white;
+        text-decoration: none;
+        &:hover {
+            color: $color-primary;
+        }
+    }
+}

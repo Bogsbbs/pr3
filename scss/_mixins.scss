@@ -1,0 +1,14 @@
+@use 'variables';
+
+@mixin button-styles($bg-color, $text-color: white) {
+    padding: 12px 30px;
+    background-color: $bg-color;
+    color: $text-color;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+@mixin container {
+    padding: 0 variables.$gap;
+}

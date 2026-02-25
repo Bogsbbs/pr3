@@ -1,0 +1,25 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.mainscreen {
+    background-color: $color-white;
+    color: $color-primary;
+    text-align: center;
+    padding: 80px 0;
+
+    &__container {
+        @include container;
+    }
+
+    &__title {
+        margin-bottom: $gap;
+    }
+
+    &__subtitle {
+        margin-bottom: $gap;
+    }
+
+    &__btn {
+        @include button-styles($color-primary, $color-white);
+    }
+}

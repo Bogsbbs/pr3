@@ -1,0 +1,34 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.request {
+    padding: 60px 0;
+    background-color: $color-light;
+
+    &__title {
+        text-align: center;
+        color: $color-primary;
+        margin-bottom: $gap;
+    }
+
+    &__form {
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: $gap;
+    }
+    &__input,
+    &__textarea {
+        padding: 15px;
+        border: 1px solid #cacaca;
+        &:focus {
+            outline: none;
+            border-color: $color-primary;
+        }
+    }
+
+    &__btn {
+        @include button-styles($color-primary);
+    }
+}

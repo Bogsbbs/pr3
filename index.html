@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт ремонта техники</title>
+    <link rel="stylesheet" href="scss/styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__logo">Ремонт</div>
+            <nav class="header__nav">
+                <a href="#price" class="header__link">Прайс</a>
+                <a href="#about" class="header__link">О нас</a>
+                <a href="#footer" class="header__link">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="mainscreen">
+        <div class="container mainscreen__container">
+            <h1 class="mainscreen__title">Ремонт техники</h1>
+            <a href="#request" class="btn mainscreen__btn">Оставить заявку</a>
+        </div>
+    </section>
+
+    <section id="price" class="price">
+        <div class="container">
+            <h2 class="price__title">Прайс-лист</h2>
+            <div class="price__list">
+                <div class="price-item">
+                    <span class="price-item__name">Замена дисплея</span>
+                    <span class="price-item__cost">ххххх ₽</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-item__name">Чистка от пыли</span>
+                    <span class="price-item__cost">ххххх ₽</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="about__title">Почему мы?</h2>
+            <div class="about__flex">
+                <div class="about__card about__card--diag">Сломается завтра</div>
+                <div class="about__card about__card--gar">Гарантии нет</div>
+                <div class="about__card about__card--visit">Находимся в подвале</div>
+            </div>
+        </div>
+    </section>
+    <section id="request" class="request">
+        <div class="container">
+            <h2 class="request__title">Заявка</h2>
+            <form class="request__form">
+                <input type="text" placeholder="Имя" class="request__input">
+                <input type="tel" placeholder="Телефон" class="request__input">
+                <input type="problem" placeholder="Проблема" class="request__textarea">
+                <button type="submit" class="btn request__btn">Отправить</button>
+            </form>
+        </div>
+    </section>
+    
+    <footer id="footer" class="footer">
+        <div class="container footer__container">
+            <p>Ремонт. Все права проданы.</p>
+            <p>+7 xoxoxoxoxo</p>
+        </div>
+    </footer>
+</body>
+</html>
